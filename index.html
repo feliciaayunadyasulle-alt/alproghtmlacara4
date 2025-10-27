@@ -1,199 +1,200 @@
-<!DOCTYPE html>
-<html lang="id">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>KOTA KENDARI</title>
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
+<!DOCTYPE html> <!-- Mendeklarasikan tipe dokumen atau web agar sesuai dengan standar HTML5-->
+<html lang="id"> <!-- Bahasa yang digunakan dan ditampilkan pada web adalah Bahasa Indonesia -->
+<head> <!-- Wadah atau tempat untuk menjelaskan informasi-informasi yang akan ditampilkan atau dicantumkan pada web atau dokumen-->
+  <meta charset="UTF-8"> <!-- Mendeklarasikan agar semua karakter pada web menggunakan UTF-8 dimana UTF-8 mendukung semua bahasa, huruf, simbol dan emoji dengan tujuan agar semua teks dan simbol dari berbagai bahasa dapat ditampilkan pada web dengan benar tanpa kesalahan -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Mengatur tampilan web agar lebar halaman sesuai lebar layar perangkat yang digunakan untuk membuka web agar tidak perlu diperbesar atau diperkecil saat pertama kali dimuat, sehingga memudahkan pengguna melihat web dengan baik di berbagai perangkat seperti ponsel, tab dan laptop.​ -->
+   <title>KOTA KENDARI</title> <!-- Mengatur dan menetapkan judul halaman web yang ditampilkan pada tab bagian atas web -->
+  <style> 
+    * { /* Menulis dode-kode perintah atau variabel untuk mengatur tampilan dan gaya elemen-elemen yang akan ditampilkan pada web*/
+      margin: 0; /* Menghilangkan jarak atau tepi luar variabel agar variabel tersebut dapat langsung menempel dengan variabel disebelahnya */
+      padding: 0;  /* Menghapus atau menghilangkan jarak antara isi di dalam tabel dan garis batas tabel (border), sehingga isi tabel dapat langsung menempel dengan batas tabel */
+      box-sizing: border-box; /* Mengatur lebar dan tinggi variabel atau elemen-elemen yang ditampilkan pada web agar sesuai dengan ukuran yang telah ditentukan, sehingga pengaturan layout tabel pada web dapat konsisten dan presisi */
     }
-    
-    body {
-      font-family: Arial, sans-serif;
-      font-size: 12px;
-      line-height: 1.2;
-      max-width: 1000px;
-      margin: 0 auto;
-      padding: 10px;
+ 
+     body { /* Mengatur gaya tampilan seluruh variabel pada web isi yang dituliskan pada kode body ini */
+      font-family: Arial, sans-serif; /* Mengatur dan menetapkan jenis huruf yang digunakan adalah Arial. Apabila Arial tidak tersedia, maka web akan menggunakan sans-serif, sehingga teks dapat mudah dibaca karena font yang digunakan konsisten dan teratur */
+      font-size: 12px; /* Mengatur ukuran font yang digunakan sebesar 12 piksel */
+      line-height: 1.2; /* Mengatur jarak vertikal antar baris teks menjadi 1.2 kali ukuran font */
+      max-width: 1000px; /* Menetapkan lebar halaman web dengan lebar maksimal 1000 piksel dan tidak melebihi nilai tersebut, sehingga halaman web apat mengecil sesuai layar perangkat kecil, tetapi tidak dapat membesar melebihi 1000 piksel agar tampilan halaman web tetap teratur */
+      margin: 0 auto; /* Mengatur dan menetapkan agar variabel berada di tengah secara horizontal. Dengan kata lain, jarak margin atas dan bawah 0 atau tidak ada, sedangkan margin kiri dan kanan diatur otomatis oleh web, sehingga variabel tersebut berada tepat di tengah secara horizontal dalam tabelnya. */
+      padding: 10px; /* Memberi jarak antara isi tabel dengan batas tabel sepanjang 10 piksel di semua sisi */
     }
     
     /* Tabel Utama */
-    .main-table {
-      width: 100%;
-      border: 2px solid #000;
-      border-collapse: collapse;
+    .main-table { /* Tabel utama yang menyelimuti seluruh variabel atau elemen pada web */
+      width: 100%; /* Mengatur lebar setiap variabel agar memenuhi 100% dari lebar elemen induknya atau tabel utama, sehingga variabel dalam tabel utama tersebut akan melebar mengikuti lebar tabel tempat masing-masing variabel */
+      border: 2px solid #000; /* Mengatur ukuran ketebalan garis tepi tabel sebesar 2 piksel, gaya garis tabel yang solid (padat, tanpa putus-putus), dan warna garis hitam yang ditandai dengan kode #000 */
+      border-collapse: collapse; /* Mengatur agar garis tepi tabel utama dengan garis-garis tabel yang bersebelahan digabung menjadi satu garis tepi tunggal agar tampilan tabellebih rapat dan rapi */
     }
     
-    .main-table td {
-      border: 1px solid #000;
-      padding: 5px;
-      vertical-align: top;
+    .main-table td { /* Mengatur tampilan semua tabel yang berada di dalam tabel utama */
+      border: 1px solid #000; /* Mengatur ukuran ketebalan garis tepi tabel sebesar 1 piksel, gaya garis tabel yang solid (padat, tanpa putus-putus), dan warna garis hitam yang ditandai dengan kode #000 */
+      padding: 5px; /* Memberi jarak antara isi tabel dengan batas tabel sebesar 5 piksel */
+      vertical-align: top; /* Mengatur variabel di dalam tabel agar sejajar secara vertikal dengan variabel tertinggi pada tabel di baris yang sama */
     }
     
     /* Header dengan Logo */
-    .header-cell {
-      text-align: center;
-      padding: 10px;
-      border-bottom: 2px solid #000;
+    .header-cell { /* Memberi dan menetapkan gaya khusus judul kolom pada tabel yang berisi juga logo di dalamnya */
+      text-align: center; /* Mengatur agar teks tersebut berada di tengah */
+      padding: 10px; /* Memberi jarak antara isi tabel dan tepi tabel sebesar 10 piksel */
+      border-bottom: 2px solid #000; /* Mengatur dan menetapkan ketebalan garis tepi bawah tabel sebesar 2 piksel hitam tebal sebesar 2 piksel,  gaya garis tabel yang solid (padat, tanpa putus-putus), dan warna garis hitam yang ditandai dengan kode #000 */
+    }
+
+    .header-content { /* Mengatur dan menetapkan gaya isi dari bagian header atau bagian atas tabel yang dapat berupa teks, gambar, atau elemen lain */
+      display: flex; /* Membuat elemen atau variabel pada header menjadi fleksibel, sehingga isi di dalamnya posisi dan ukurannya dapat lebih mudah diatur */
+      align-items: center; /* Meratakan semua elemen pada tabel header ke tengah secara vertikal */
+      gap: 15px; /* Memberi jarak antar elemen pada tabel sebesar 15 piksel */
     }
     
-    .header-content {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 15px;
+    .header-content img { /* Mengatur dan menetapkan gaya khusus pada elemen <img> atau logo yang ada pada tabel header */
+      width: 80px; /* Mengatur lebar gambar atau logo sebesar 80 piksel */
+      height: auto; /*Mengatur dan menyesuaikan tinggi gambar atau logo secara proporsional dengan lebarnya */
     }
     
-    .header-content img {
-      width: 80px;
-      height: auto;
+    .header-text h1 { /* Mengatur dan menetapkan gaya khusus pada judul (h1) berbentuk teks yang ada pada tabel header */
+        font-size: 18px; /* Mengatur ukuran teks sebesar 18 piksel */
+       font-weight: bold; /* Mengatur agar teks menjadi tebal */
+       margin: 0; /* Menghilangkan semua jarak antar teks dengan elemen lain */
     }
     
-    .header-text h1 {
-      font-size: 18px;
-      font-weight: bold;
-      margin: 0;
-    }
-    
-    .header-text h2 {
-      font-size: 16px;
-      font-weight: normal;
-      margin: 0;
-      font-style: italic;
+    .header-text h2 { /*  Mengatur dan menetapkan gaya khusus pada teks yang berada di bawah judul atau (h1) berbentuk teks yang ada pada tabel header */
+      font-size: 16px; /* Mengatur ukuran teks sebesar 16 piksel */
+      font-weight: normal; /* Mengatur teks agar normal atau tidak tebal */
+      margin: 0; /* Menghilangkan semua jarak antar teks dengan elemen lain */
+      font-style: italic; /* Membuat teks menjadi miring */
     }
     
     /* Sidebar */
-    .sidebar-cell {
-      width: 150px;
-      font-weight: bold;
-      font-size: 11px;
-      line-height: 1.4;
-      background-color: #f8f8f8;
+    .sidebar-cell { /* Mengatur dan menetapkan gaya pada tabel di sidebar atau tabel di samping tabel utama */
+      width: 150px; /* Mengatur lebar tabel sebesar 150 piksel */
+      font-weight: bold; /* Membuat teks menjadi tebal */
+      font-size: 11px; /* Mengatur ukuran teks agar teks menjadi sebesar 11 piksel */
+      line-height: 1.4; /* Mengatur jarak baris antar teks di dalam tabel tersebut menjadi 1.4 kali lebih tinggi dari jarak baris teks pada biasanya */
+      background-color: #f8f8f8; /* Mengatur warna latar belakang tabel menjadi warna abu-abu yang terang dimana warna ini diberi kode #f8f8f8 */
     }
     
     /* Content Area */
-    .content-cell {
-      padding: 0;
+    .content-cell { /* Mengatur gaya setiap sel atau bagian yang ada pada tabel utama. Kode ini berbeda dengan main table karena main table mengatur tabel utama secara garis besar, bukan berdasarkan sel-sel tabel */
+      padding: 0; /* Menghilangkan jarak antara isi tabel dengan garis tepi tabel, sehingga isi tabel dapat langsung menempel pada garis batas tepi */
     }
     
     /* Tabel Data */
-    .data-container {
-      width: 100%;
-      border: 1px solid #000;
-      border-collapse: collapse;
+    .data-container { /* Mengatur tampilan tabel yang berisi data-data */
+      width: 100%; /* Mengatur lebar tabel sebesar 150 piksel */
+      border: 1px solid #000; /* Mengatur ketebalan garis tepi tabel 1 piksel, gaya garis solid atau padat dan berwarna hitam yang diberi kode #000 */
+      border-collapse: collapse; /* Menggabungkan garis-garis tabel agar tampilan tabel menjadi lebih rapi */
     }
     
-    .data-container th {
-      border: 1px solid #000;
-      padding: 4px;
-      font-size: 11px;
-      font-weight: bold;
-      background-color: #f0f0f0;
+    .data-container th { /* Mengatur tampilan judul tabel yang ada pada bagian data utama tersebut */
+      border: 1px solid #000; /* Mengatur ketebalan garis tepi tabel 1 piksel, gaya garis solid atau padat dan berwarna hitam yang diberi kode #000 */
+      padding: 4px; /* Memberi jarak antara isi tabel dan garis tepi tabel sebesar 4 piksel */
+      font-size: 11px; /* Mengatur ukuran teks agar teks menjadi sebesar 11 piksel */
+      font-weight: bold; /* Membuat teks menjadi tebal */
+      background-color: #f0f0f0; /* Mengatur warna latar belakang tabel menjadi warna abu-abu yang sangat terang hampir putih dimana warna ini diberi kode #f0f0f0 */
     }
     
-    .data-table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 10px;
+    .data-table { /* Mengatur dan menetapkan gaya tampilan pada tabel yang berisi data */
+      width: 100%; /* Mengatur lebar setiap variabel agar memenuhi 100% dari lebar elemen induknya atau tabel utama, sehingga variabel dalam tabel utama tersebut akan melebar mengikuti lebar tabel tempat masing-masing variabel */
+      border-collapse: collapse; /* Mengatur agar garis tepi tabel utama dengan garis-garis tabel yang bersebelahan digabung menjadi satu garis tepi tunggal agar tampilan tabel lebih rapat dan rapi */
+      font-size: 10px; /* Mengatur ukuran teks agar teks menjadi sebesar 10 piksel */
     }
     
-    .data-table th,
-    .data-table td {
-      border: 1px solid #000;
-      padding: 3px 4px;
-      text-align: center;
+    .data-table th, /* Mengatur tampilan atau gaya sel sel tabel judul kolom */
+    .data-table td { /* Mengatur tampilan atau gaya sel-sel tabel yang berisi data-data tentang Kota Kendari */
+      border: 1px solid #000; /* Mengatur ketebalan garis tepi tabel 1 piksel, gaya garis solid atau padat dan berwarna hitam yang diberi kode #000 */
+       padding: 3px 4px; /* Mengatur jarak atas bawah antara isi tabel dengan tabel sebanyak 3 piksel dan kanan kiri sebanyak 4 piksel */
+      text-align: center; /* Mengatur teks yang berada pada tabel ini berada di tengah */
     }
     
-    .data-table th {
-      background-color: #f0f0f0;
-      font-weight: bold;
+    .data-table th { /* Mengatur tampilan atau gaya sel sel tabel judul kolom */
+      background-color: #f0f0f0; /* Mengatur warna latar belakang tabel menjadi warna abu-abu yang sangat terang hampir putih dimana warna ini diberi kode #f0f0f0 */
+      font-weight: bold;  /* Membuat teks menjadi tebal */
     }
     
-    /* Footer */
-    .footer-cell {
-      text-align: center;
-      padding: 8px;
-      border-top: 2px solid #000;
-      font-size: 11px;
+      /* Footer */ 
+    .footer-cell { /* Mengatur dan menetapka tampilkan atau gaya khusus pada bagian paling bawah tabel atau halaman */
+      text-align: center; /* Mengatur teks yang berada pada tabel ini berada di tengah */
+      padding: 8px; /* Memberi jarak antara isi tabel dan garis tepi tabel sebesar 8 piksel */
+      border-top: 2px solid #000; /* Mengatur dan menetapkan ketebalan garis tepi bawah tabel sebesar 2 piksel hitam tebal sebesar 2 piksel,  gaya garis tabel yang solid (padat, tanpa putus-putus), dan warna garis hitam yang ditandai dengan kode #000 */
+      font-size: 11px; /* Mengatur ukuran font yang digunakan sebesar 11 piksel */
     }
-  </style>
-</head>
-<body>
+  </style> <!-- Mengakhiri pengaturan tampilan atau gaya khusus semua variabel yang ada pada web -->
+</head> <!-- Mengakhiri rangkaian variabel atau menutup wadah yang diawali dengan head -->
+<body> <!-- Mengawali penambahan informasi yang akan ditampilkan pada web -->
 
-  <table class="main-table">
+  <table class="main-table"> <!-- Membuat tabel utama yang akan memuat semua informasi-informasi atau data-data -->
     <!-- Header Row -->
-    <tr>
-      <td colspan="2" class="header-cell">
-        <div class="header-content">
-          <img src="Lambang_Kota_Kendari_2022.png" alt="Logo Kendari">
-          <div class="header-text">
-            <h1>SISTEM INFORMASI STATISTIK</h1>
-            <h2>KOTA KENDARI</h2>
-          </div>
-        </div>
-      </td>
-    </tr>
+     <tr> <!--Membuat baris baru atau sel tabel baru pada tabel utama-->
+     <td colspan="2" class="header-cell"> <!--Membuat sel atau kolom pada tabel utama dimana selnya melebar hingga menutupi dua kolom dan diberi nama kelas header-->
+        <div class="header-content"> <!-- Sebagai wadah untuk menulis variabel-variabel yang bertujuan untuk mengatur tampilan atau gaya khusus elemen yang ada pada tabel header-->
+          <img src="Lambang_Kota_Kendari_2022.png" alt="Logo Kendari"> <!-- Memuat gambar yang akan ditampilkan pada web dan terdapat alamat file gambar dimana gambar tersebut diambil. Jika gambar tidak dapat dimuat, maka ada alternatif lain berupa teks yang akan ditampilkan -->
+          <div class="header-text"> <!-- Sebagai wadah untuk menulis variabel-variabel yang bertujuan untuk mengatur tampilan atau gaya khusus teks yang ada pada tabel header-->
+            <h1>SISTEM INFORMASI STATISTIK</h1> <!-- Membuat judul tabel pada kolom header dengan ukuran h1 atau yang paling besar di web tersebut-->
+            <h2>KOTA KENDARI</h2> <!-- Membuat judul tabel kedua pada kolom header dengan ukuran h2 atau lebih kecil dari judul pertama atau h1 di web tersebut-->
+          </div> <!-- Mengakhiri pengaturan tampilan elemen-elemen yang diawali dengan div class=header-content-->
+        </div> <!-- Mengakhiri pengaturan tampilan teks-teks yang diawali dengan div class=header-teks-->
+      </td> <!--Megakhiri pengaturan tampilan sel tabel atau kolom baru pada tabel utama-->
+    </tr> <!--Megakhiri pengaturan tampilan tabel utama-->
     
     <!-- Content Row -->
     <tr>
       <!-- Sidebar -->
-      <td class="sidebar-cell">
-        Penduduk<br>
-        Geografi dan iklim<br>
-        Pemerintahan<br>
-        Sosial<br>
-        Pertanian<br>
-        Industri<br>
-        Pariwisata dan<br>
+      <td class="sidebar-cell"> <!-- Mengatur tampilan sel atau kolom tabel baru -->
+        Penduduk<br> <!-- Teks ini pindah ke baris baru pada tabel -->
+        Geografi dan iklim<br> <!-- Teks ini pindah ke baris baru di bawah teks pertama pada tabel -->
+        Pemerintahan<br> <!-- Teks ini pindah ke baris baru di bawah teks kedua pada tabel -->
+        Sosial<br> <!-- Teks ini pindah ke baris baru di bawah teks ketiga pada tabel -->
+        Pertanian<br> <!-- Teks ini pindah ke baris baru di bawah teks keempat pada tabel -->
+        Industri<br> <!-- Teks ini pindah ke baris baru di bawah teks kelima pada tabel -->
+        Pariwisata dan<br> <!-- Teks ini pindah ke baris baru di bawah teks keenam pada tabel -->
         Keuangan
-      </td>
+      </td> <!--Mengakhiri pengaturan tampilan pada sel atau kolom tabel yang baru-->
       
       <!-- Main Content -->
-      <td class="content-cell">
-        <table class="data-container">
-          <tr>
-            <th>Tabel 1. Jumlah Penduduk Menurut Kecamatan di Kota Kendari Tahun 2024</th>
-          </tr>
-          <tr>
-            <td style="padding: 2px;">
-              <table class="data-table">
-                <tr>
-                  <th style="width: 30%">KECAMATAN</th>
-                  <th style="width: 20%">LUAS WILAYAH (km²)</th>
-                  <th style="width: 25%">JUMLAH PENDUDUK (jiwa)</th>
-                  <th style="width: 25%">KEPADATAN (jiwa/km²)</th>
-                </tr>
-                <tr><td>Mandonga</td><td>25,50</td><td>30.000</td><td>1.176,00</td></tr>
-                <tr><td>Puuwatu</td><td>32,40</td><td>45.000</td><td>1.388,00</td></tr>
-                <tr><td>Baruga</td><td>28,60</td><td>40.000</td><td>1.398,00</td></tr>
-                <tr><td>Poasia</td><td>30,25</td><td>35.500</td><td>1.173,55</td></tr>
-                <tr><td>Abeli</td><td>27,40</td><td>28.700</td><td>1.047,45</td></tr>
-                <tr><td>Kadia</td><td>24,80</td><td>41.200</td><td>1.661,29</td></tr>
-                <tr><td>Baruga Timur</td><td>22,75</td><td>33.400</td><td>1.468,13</td></tr>
-                <tr><td>Wua-Wua</td><td>26,10</td><td>56.800</td><td>2.176,25</td></tr>
-                <tr><td>Mandonga Barat</td><td>31,90</td><td>37.600</td><td>1.178,68</td></tr>
-                <tr><td>Puuwatu Utara</td><td>35,45</td><td>42.900</td><td>1.210,59</td></tr>
-                <tr><td>Kambu</td><td>33,85</td><td>49.000</td><td>1.447,92</td></tr>
-                <tr><td>Nambo</td><td>29,65</td><td>27.500</td><td>927,06</td></tr>
-                <tr><td>Puuwatu Selatan</td><td>38,20</td><td>31.800</td><td>832,46</td></tr>
-              </table>
-            </td>
-          </tr>
-        </table>
-      </td>
-    </tr>
+      <td class="content-cell"> <!--Membuat tabel baru di tabel utama untuk menampung data-data Kota Kendari yang akan dimuat.-->
+        <table class="data-container"> <!--Membuat sel-sel atau kolom di tabel utama untuk menampung tabel data -->
+          <tr> <!-- Membuat baris baru pada tabel-->
+            <th>Tabel 1. Jumlah Penduduk Menurut Kecamatan di Kota Kendari Tahun 2024</th> <!--Baris baru tersebut menjadi tempat untuk judul kolom pada tabel-->
+          </tr> <!--Menutup pengaturan baris baru pada tabel-->
+          <tr> <!-- Membuat baris tabel baru kedua di bawah tabel judul-->
+            <td style="padding: 2px;"> <!-- Membuat sel atau kolom baru pada tabel dengan jarak antara sel atau kolom baru tersebut dengan tabel lain sebesar 2 piksel-->
+              <table class="data-table"> <!-- Membuat sel atau kolom tabel untuk menampung data-data Kota Kendari yang diberi nama “data-table” agar tampilannya dapat diatur -->
+                <tr> <!-- Membuat baris tabel baru -->
+                  <th style="width: 30%">KECAMATAN</th> <!--Baris baru tersebut menjadi tempat untuk judul Kecamatan pada tabel dengan lebar tabel sebesar 30%-->
+                  <th style="width: 20%">LUAS WILAYAH (km²)</th> <!--Baris baru tersebut menjadi tempat untuk judul Luas Wilayah pada tabel dengan lebar tabel sebesar 20%-->
+                  <th style="width: 25%">JUMLAH PENDUDUK (jiwa)</th> <!--Baris baru tersebut menjadi tempat untuk judul Jumlah Penduduk pada tabel dengan lebar tabel sebesar 25%-->
+                  <th style="width: 25%">KEPADATAN (jiwa/km²)</th> <!--Baris baru tersebut menjadi tempat untuk judul Kepadatan pada tabel dengan lebar tabel sebesar 25%-->
+                </tr> <!--Mengakhiri pengaturan tampilan pada baris baru tabel -->
+            <tr><td>Mandonga</td><td>25,50</td><td>30.000</td><td>1.176,00</td></tr> <!-- Membuat baris baru pada masing-masing kolom sesuai jenis datanya dimana baris ini menampilkan data Kecamatan Mandonga dengan luas wilayah 25,50 km², jumlah penduduk 30.000 jiwa dan kepadatan 1.176,00 jiwa/km² -->
+            <tr><td>Puuwatu</td><td>32,40</td><td>45.000</td><td>1.388,00</td></tr> <!-- Membuat baris baru pada masing-masing kolom sesuai jenis datanya dimana baris ini menampilkan menampilkan data Kecamatan Puuwatu dengan luas wilayah 32,40 km², jumlah penduduk 45.000 jiwa dan kepadatan 1.388,00 jiwa/km² -->
+            <tr><td>Baruga</td><td>28,60</td><td>40.000</td><td>1.398,00</td></tr> <!-- Membuat baris baru pada masing-masing kolom sesuai jenis datanya dimana baris ini menampilkan data Kecamatan Baruga dengan luas wilayah 28,60 km², jumlah penduduk 40.000 jiwa dan kepadatan 1.398,00 jiwa/km² -->
+            <tr><td>Poasia</td><td>30,25</td><td>35.500</td><td>1.173,55</td></tr> <!-- Membuat baris baru pada masing-masing kolom sesuai jenis datanya dimana baris ini menampilkan data Kecamatan Poasia dengan luas wilayah 30,25 km², jumlah penduduk 35.500 jiwa dan kepadatan 1.173,55 jiwa/km² -->
+            <tr><td>Abeli</td><td>27,40</td><td>28.700</td><td>1.047,45</td></tr> <!-- Membuat baris baru pada masing-masing kolom sesuai jenis datanya dimana baris ini menampilkan data Kecamatan Abeli dengan luas wilayah 27,40 km², jumlah penduduk 28.700 jiwa dan kepadatan 1.047,45 jiwa/km² -->
+            <tr><td>Kadia</td><td>24,80</td><td>41.200</td><td>1.661,29</td></tr> <!-- Membuat baris baru pada masing-masing kolom sesuai jenis datanya dimana baris ini menampilkan data Kecamatan Kadia dengan luas wilayah 24,80 km², jumlah penduduk 41.200 jiwa dan kepadatan 1.661,29 jiwa/km² -->
+            <tr><td>Baruga Timur</td><td>22,75</td><td>33.400</td><td>1.468,13</td></tr> <!-- Membuat baris baru pada masing-masing kolom sesuai jenis datanya dimana baris ini menampilkan data Kecamatan Baruga Timur dengan luas wilayah 22,75 km², jumlah penduduk 33.400 jiwa dan kepadatan 1.468,13 jiwa/km² -->
+            <tr><td>Wua-Wua</td><td>26,10</td><td>56.800</td><td>2.176,25</td></tr> <!-- Membuat baris baru pada masing-masing kolom sesuai jenis datanya dimana baris ini menampilkan data Kecamatan Wua-Wua dengan luas wilayah 26,10 km², jumlah penduduk 56.800 jiwa dan kepadatan 2.176,25 jiwa/km² -->
+            <tr><td>Mandonga Barat</td><td>31,90</td><td>37.600</td><td>1.178,68</td></tr> <!-- Membuat baris baru pada masing-masing kolom sesuai jenis datanya dimana baris ini menampilkan data Kecamatan Mandonga Barat dengan luas wilayah 31,90 km², jumlah penduduk 37.600 jiwa dan kepadatan 1.178,68 jiwa/km² -->
+            <tr><td>Puuwatu Utara</td><td>35,45</td><td>42.900</td><td>1.210,59</td></tr> <!-- Membuat baris baru pada masing-masing kolom sesuai jenis datanya dimana baris ini menampilkan data Kecamatan Puuwatu Utara dengan luas wilayah 35,45 km², jumlah penduduk 42.900 jiwa dan kepadatan 1.210,59 jiwa/km² -->
+            <tr><td>Kambu</td><td>33,85</td><td>49.000</td><td>1.447,92</td></tr> <!-- Membuat baris baru pada masing-masing kolom sesuai jenis datanya dimana baris ini menampilkan data Kecamatan Kambu dengan luas wilayah 33,85 km², jumlah penduduk 49.000 jiwa dan kepadatan 1.447,92 jiwa/km² -->
+            <tr><td>Nambo</td><td>29,65</td><td>27.500</td><td>927,06</td></tr> <!-- Membuat baris baru pada masing-masing kolom sesuai jenis datanya dimana baris ini menampilkan data Kecamatan Nambo dengan luas wilayah 29,65 km², jumlah penduduk 27.500 jiwa dan kepadatan 927,06 jiwa/km² -->
+            <tr><td>Puuwatu Selatan</td><td>38,20</td><td>31.800</td><td>832,46</td></tr> <!-- Membuat baris baru pada masing-masing kolom sesuai jenis datanya dimana baris ini menampilkan data Kecamatan Puuwatu Selatan dengan luas wilayah 38,20 km², jumlah penduduk 31.800 jiwa dan kepadatan 832,46 jiwa/km² -->
+
+         </table> <!-- Mengakhiri pengaturan tampilan tabel data rinci yang memuat semua informasi atau data-data mengenai kecamatan, luas wilayah, jumlah penduduk dan kepadatan -->
+      </td> <!-- Mengakhiri pengaturan tampilan sel atau kolom-kolom tabel yang menampung tabel data rinci -->
+    </tr> <!-- Mengakhiri pengaturan tampilan baris tabel yang menampung setiap jenis informasi pada tabel data rinci-->
+   </table> <!-- Mengakhiri pengaturan tampilan tabel utama bagian isi -->
+  </td> <!-- Mengakhiri pengaturan tampilan sel utama tabel yang menampung data-container -->
+</tr> <!-- Mengakhiri pengaturan tampilan baris utama tabel yang memuat seluruh isi tabel -->
+
     
     <!-- Footer Row -->
-    <tr>
-      <td colspan="2" class="footer-cell">
-        <p style="margin: 0;">Pemerintah Kota Kendari</p>
-        <p style="margin: 0;">Jl. Ahmad Yani No.123 Kendari, Sulawesi Tenggara</p>
-      </td>
-    </tr>
-  </table>
+      <tr> <!-- Membuat baris baru di bagian paling bawah tabel  -->
+     <td colspan="2" class="footer-cell"> <!-- Baris baru tersebut menutupi 2 kolom dan diberi kelas footer-cell agar dapat diatur dengan tampilan khusus -->
+    <p style="margin: 0;">Pemerintah Kota Kendari</p> <!-- Memuat teks "Pemerintah Kota Kendari" tanpa adanya jarak dengan teks di bawahnya-->
+    <p style="margin: 0;">Jl. Ahmad Yani No.123 Kendari, Sulawesi Tenggara</p> <!-- Memuat teks berisi informasi mengenai alamat kantor tanpa adanya jarak dengan teks di atasnya -->
+  </td> <!-- Mengakhiri pengaturan tampilan baris footer-cell-->
+</tr> <!-- Mengakhiri pengaturan tampilan baris baru paling bawah tabel-->
+</table> <!-- Mengakhiri pengaturan tabel utama pada web secara keseluruhan-->
 
-</body>
-</html>
+</body> <!-- Mengakhiri pengaturan tampilan bagian isi halaman -->
+</html> <!-- Menutup dan mengakhiri pembuatan dokumen HTML secara keseluruhan -->
